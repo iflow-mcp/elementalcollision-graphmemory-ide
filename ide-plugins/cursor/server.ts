@@ -3,9 +3,9 @@
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { CallToolRequestSchema, ListToolsRequestSchema } from '@modelcontextprotocol/sdk/types.js';
-import { GraphMemoryMCPClient } from '../shared/mcp-client.js';
-import { MCPClientConfig, GRAPHMEMORY_TOOLS } from '../shared/types.js';
-import { ConfigLoader, ValidationHelper, ErrorHelper } from '../shared/utils.js';
+import { GraphMemoryMCPClient } from './shared/mcp-client.js';
+import { MCPClientConfig, GRAPHMEMORY_TOOLS } from './shared/types.js';
+import { ConfigLoader, ValidationHelper, ErrorHelper } from './shared/utils.js';
 
 /**
  * GraphMemory MCP Server for Cursor IDE
@@ -372,4 +372,4 @@ const server = new GraphMemoryCursorServer();
 server.run().catch((error) => {
   console.error('Failed to start GraphMemory MCP server:', error);
   process.exit(1);
-}); 
+});
